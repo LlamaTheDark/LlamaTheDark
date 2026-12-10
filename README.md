@@ -3,11 +3,7 @@
 I'm Seamus Morrison, a student at BYU studying Computer Science.
 
 Email: llamathedark@gmail.com<br>
-Discord: ogltd<br>
-Minecraft (Java): ogltd<br>
-Minecraft (Bedrock): DarthTater13<br>
-
-hmu, let's play Minecraft
+Discord: llamathedark
 
 
 <!--
